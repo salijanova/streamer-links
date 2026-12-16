@@ -1,0 +1,330 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at top, #172554 0%, #090d16 55%, #05070d 100%);
+  color: #f8fafc;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(15, 23, 42, 0.88);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 24px;
+  padding: 28px 22px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(10px);
+}
+
+.profile {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.avatar {
+  width: 98px;
+  height: 98px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 12px;
+  border: 3px solid #38bdf8;
+  box-shadow: 0 0 24px rgba(56, 189, 248, 0.28);
+}
+
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(74, 222, 128, 0.28);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.profile h1 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.bio {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #94a3b8;
+}
+
+.links {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.btn {
+  width: 100%;
+  padding: 13px 16px;
+  border-radius: 14px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.social-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 12px 12px;
+  border-radius: 16px;
+  text-decoration: none;
+  background: rgba(30, 41, 59, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  color: #f8fafc;
+  transition: transform 0.15s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.social-card:hover {
+  transform: translateY(-2px);
+}
+
+.social-card.telegram:hover {
+  border-color: rgba(56, 189, 248, 0.55);
+  background: rgba(14, 165, 233, 0.14);
+}
+
+.social-card.instagram:hover {
+  border-color: rgba(244, 63, 94, 0.55);
+  background: rgba(225, 29, 72, 0.14);
+}
+
+.social-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.social-card.telegram .social-icon {
+  color: #38bdf8;
+}
+
+.social-card.instagram .social-icon {
+  color: #fb7185;
+}
+
+.social-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+
+.social-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.social-sub {
+  font-size: 12px;
+  color: #94a3b8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.btn-donate {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(22, 163, 74, 0.25);
+}
+
+.donate-card {
+  background: rgba(2, 6, 23, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 18px;
+  padding: 16px;
+}
+
+.donate-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.donate-title {
+  font-size: 13px;
+  color: #cbd5e1;
+  font-weight: 500;
+}
+
+.card-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.12);
+  padding: 3px 8px;
+  border-radius: 8px;
+}
+
+.card-number {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #f8fafc;
+  margin-bottom: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-copy {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.donate-section {
+  margin-bottom: 18px;
+}
+
+.section-title {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #94a3b8;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.donate-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn-service {
+  color: #ffffff;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.btn-service.tirikchilik {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+}
+
+.btn-service.idonate {
+  background: linear-gradient(135deg, #ea580c, #c2410c);
+}
+
+.btn-service.donationalerts {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.social-card.uc-service {
+  margin-top: -8px;
+  margin-bottom: 18px;
+  border-color: rgba(250, 204, 21, 0.35);
+  background: linear-gradient(135deg, rgba(234, 179, 8, 0.14), rgba(30, 41, 59, 0.9));
+}
+
+.social-card.uc-service:hover {
+  border-color: rgba(250, 204, 21, 0.7);
+  background: linear-gradient(135deg, rgba(234, 179, 8, 0.22), rgba(30, 41, 59, 0.95));
+}
+
+.social-card.uc-service .social-icon {
+  color: #facc15;
+}
+
+.service-badge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: rgba(250, 204, 21, 0.16);
+  color: #fde047;
+  flex-shrink: 0;
+}
+
+/* Liquipedia kartochkasi */
+.social-card.liquipedia {
+  margin-top: -8px;
+  margin-bottom: 18px;
+  border-color: rgba(56, 189, 248, 0.35);
+  background: linear-gradient(135deg, rgba(14, 165, 233, 0.14), rgba(30, 41, 59, 0.9));
+}
+
+.social-card.liquipedia:hover {
+  border-color: rgba(56, 189, 248, 0.7);
+  background: linear-gradient(135deg, rgba(14, 165, 233, 0.22), rgba(30, 41, 59, 0.95));
+}
+
+.social-card.liquipedia .social-icon {
+  color: #38bdf8;
+}
+
+.info-badge {
+  background: rgba(56, 189, 248, 0.16);
+  color: #7dd3fc;
+}
+
+/* Boosty donat tugmasi */
+.btn-service.boosty {
+  background: linear-gradient(135deg, #f15f2c, #d9480f);
+  color: #ffffff;
+}
+
+/* Discord kartochkasi */
+.social-card.discord {
+  margin-top: -8px;
+  margin-bottom: 18px;
+  border-color: rgba(129, 140, 248, 0.35);
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.16), rgba(30, 41, 59, 0.9));
+}
+
+.social-card.discord:hover {
+  border-color: rgba(129, 140, 248, 0.72);
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.24), rgba(30, 41, 59, 0.95));
+}
+
+.social-card.discord .social-icon {
+  color: #818cf8;
+}
+
+.discord-badge {
+  background: rgba(99, 102, 241, 0.18);
+  color: #a5b4fc;
+}
